@@ -1,0 +1,75 @@
+{
+  "categorias": [
+    { "id": 1, "nome": "Ficção Científica", "descricao": "Histórias especulativas sobre ciência e futuro" },
+    { "id": 2, "nome": "Fantasia", "descricao": "Mundos imaginários, magia e criaturas fantásticas" },
+    { "id": 3, "nome": "Romance", "descricao": "Histórias centradas em relações e sentimentos" },
+    { "id": 4, "nome": "Tecnologia", "descricao": "Livros técnicos sobre programação e engenharia" },
+    { "id": 5, "nome": "Biografia", "descricao": "Histórias de vida de pessoas reais" },
+    { "id": 6, "nome": "Suspense", "descricao": "Tramas de tensão e mistério" }
+  ],
+  "autores": [
+    { "id": 1, "nome": "Isaac Asimov", "nacionalidade": "Estadunidense", "bio": "Um dos autores mais influentes da ficção científica moderna.", "fotoUrl": "" },
+    { "id": 2, "nome": "J.R.R. Tolkien", "nacionalidade": "Britânico", "bio": "Criador da Terra-média e um dos fundadores da fantasia moderna.", "fotoUrl": "" },
+    { "id": 3, "nome": "Machado de Assis", "nacionalidade": "Brasileiro", "bio": "Um dos maiores nomes da literatura brasileira.", "fotoUrl": "" },
+    { "id": 4, "nome": "Robert C. Martin", "nacionalidade": "Estadunidense", "bio": "Referência em boas práticas de desenvolvimento de software.", "fotoUrl": "" },
+    { "id": 5, "nome": "Agatha Christie", "nacionalidade": "Britânica", "bio": "Autora best-seller de romances policiais.", "fotoUrl": "" },
+    { "id": 6, "nome": "Clarice Lispector", "nacionalidade": "Brasileira", "bio": "Uma das escritoras mais importantes da literatura de língua portuguesa.", "fotoUrl": "" },
+    { "id": 7, "nome": "George Orwell", "nacionalidade": "Britânico", "bio": "Autor de obras marcantes sobre totalitarismo e sociedade.", "fotoUrl": "" },
+    { "id": 8, "nome": "Martin Fowler", "nacionalidade": "Britânico", "bio": "Autor de referência em arquitetura de software.", "fotoUrl": "" },
+    { "id": 9, "nome": "Jane Austen", "nacionalidade": "Britânica", "bio": "Autora clássica de romances de costumes.", "fotoUrl": "" },
+    { "id": 10, "nome": "Stephen King", "nacionalidade": "Estadunidense", "bio": "Mestre do suspense e terror contemporâneo.", "fotoUrl": "" }
+  ],
+  "livros": [
+    { "id": 1, "titulo": "Fundação", "autorId": 1, "categoriaId": 1, "isbn": "978-8576570001", "anoPublicacao": 1951, "sinopse": "O início da saga que narra o declínio e renascimento de um império galáctico.", "capaUrl": "", "quantidadeTotal": 4, "quantidadeDisponivel": 2 },
+    { "id": 2, "titulo": "Eu, Robô", "autorId": 1, "categoriaId": 1, "isbn": "978-8576570002", "anoPublicacao": 1950, "sinopse": "Contos sobre robótica e as Três Leis da Robótica.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 0 },
+    { "id": 3, "titulo": "O Hobbit", "autorId": 2, "categoriaId": 2, "isbn": "978-8576570003", "anoPublicacao": 1937, "sinopse": "A jornada de Bilbo Bolseiro rumo à Montanha Solitária.", "capaUrl": "", "quantidadeTotal": 5, "quantidadeDisponivel": 3 },
+    { "id": 4, "titulo": "O Senhor dos Anéis: A Sociedade do Anel", "autorId": 2, "categoriaId": 2, "isbn": "978-8576570004", "anoPublicacao": 1954, "sinopse": "O início da jornada para destruir o Um Anel.", "capaUrl": "", "quantidadeTotal": 4, "quantidadeDisponivel": 1 },
+    { "id": 5, "titulo": "Dom Casmurro", "autorId": 3, "categoriaId": 3, "isbn": "978-8576570005", "anoPublicacao": 1899, "sinopse": "Bentinho narra sua obsessão pelo possível ciúme envolvendo Capitu.", "capaUrl": "", "quantidadeTotal": 6, "quantidadeDisponivel": 4 },
+    { "id": 6, "titulo": "Memórias Póstumas de Brás Cubas", "autorId": 3, "categoriaId": 3, "isbn": "978-8576570006", "anoPublicacao": 1881, "sinopse": "Um defunto-autor narra sua própria vida.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 3 },
+    { "id": 7, "titulo": "Código Limpo", "autorId": 4, "categoriaId": 4, "isbn": "978-8576570007", "anoPublicacao": 2008, "sinopse": "Boas práticas para escrever código legível e sustentável.", "capaUrl": "", "quantidadeTotal": 5, "quantidadeDisponivel": 2 },
+    { "id": 8, "titulo": "Arquitetura Limpa", "autorId": 4, "categoriaId": 4, "isbn": "978-8576570008", "anoPublicacao": 2017, "sinopse": "Princípios para projetar sistemas duráveis e flexíveis.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 1 },
+    { "id": 9, "titulo": "Assassinato no Expresso Oriente", "autorId": 5, "categoriaId": 6, "isbn": "978-8576570009", "anoPublicacao": 1934, "sinopse": "Hercule Poirot investiga um crime a bordo de um trem.", "capaUrl": "", "quantidadeTotal": 4, "quantidadeDisponivel": 4 },
+    { "id": 10, "titulo": "E Não Sobrou Nenhum", "autorId": 5, "categoriaId": 6, "isbn": "978-8576570010", "anoPublicacao": 1939, "sinopse": "Dez pessoas isoladas em uma ilha começam a morrer uma a uma.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 0 },
+    { "id": 11, "titulo": "A Hora da Estrela", "autorId": 6, "categoriaId": 3, "isbn": "978-8576570011", "anoPublicacao": 1977, "sinopse": "A trajetória de Macabéa, uma jovem nordestina no Rio de Janeiro.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 3 },
+    { "id": 12, "titulo": "A Paixão Segundo G.H.", "autorId": 6, "categoriaId": 3, "isbn": "978-8576570012", "anoPublicacao": 1964, "sinopse": "Uma experiência existencial narrada em primeira pessoa.", "capaUrl": "", "quantidadeTotal": 2, "quantidadeDisponivel": 2 },
+    { "id": 13, "titulo": "1984", "autorId": 7, "categoriaId": 1, "isbn": "978-8576570013", "anoPublicacao": 1949, "sinopse": "Um retrato distópico de vigilância e controle totalitário.", "capaUrl": "", "quantidadeTotal": 6, "quantidadeDisponivel": 2 },
+    { "id": 14, "titulo": "A Revolução dos Bichos", "autorId": 7, "categoriaId": 1, "isbn": "978-8576570014", "anoPublicacao": 1945, "sinopse": "Uma fábula sobre poder e corrupção em uma fazenda.", "capaUrl": "", "quantidadeTotal": 4, "quantidadeDisponivel": 4 },
+    { "id": 15, "titulo": "Refatoração", "autorId": 8, "categoriaId": 4, "isbn": "978-8576570015", "anoPublicacao": 1999, "sinopse": "Técnicas para melhorar o design de código existente.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 0 },
+    { "id": 16, "titulo": "Padrões de Arquitetura de Aplicações Corporativas", "autorId": 8, "categoriaId": 4, "isbn": "978-8576570016", "anoPublicacao": 2002, "sinopse": "Catálogo de padrões para sistemas corporativos.", "capaUrl": "", "quantidadeTotal": 2, "quantidadeDisponivel": 1 },
+    { "id": 17, "titulo": "Orgulho e Preconceito", "autorId": 9, "categoriaId": 3, "isbn": "978-8576570017", "anoPublicacao": 1813, "sinopse": "Elizabeth Bennet e o orgulhoso Sr. Darcy em um clássico romance de costumes.", "capaUrl": "", "quantidadeTotal": 5, "quantidadeDisponivel": 3 },
+    { "id": 18, "titulo": "Razão e Sensibilidade", "autorId": 9, "categoriaId": 3, "isbn": "978-8576570018", "anoPublicacao": 1811, "sinopse": "As irmãs Dashwood navegam amor e razão na sociedade inglesa.", "capaUrl": "", "quantidadeTotal": 2, "quantidadeDisponivel": 2 },
+    { "id": 19, "titulo": "It: A Coisa", "autorId": 10, "categoriaId": 6, "isbn": "978-8576570019", "anoPublicacao": 1986, "sinopse": "Um grupo de amigos enfrenta uma entidade maligna em Derry.", "capaUrl": "", "quantidadeTotal": 4, "quantidadeDisponivel": 1 },
+    { "id": 20, "titulo": "O Iluminado", "autorId": 10, "categoriaId": 6, "isbn": "978-8576570020", "anoPublicacao": 1977, "sinopse": "Jack Torrance e sua família isolados no Hotel Overlook.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 3 },
+    { "id": 21, "titulo": "Fundação e Império", "autorId": 1, "categoriaId": 1, "isbn": "978-8576570021", "anoPublicacao": 1952, "sinopse": "A continuação da saga Fundação.", "capaUrl": "", "quantidadeTotal": 2, "quantidadeDisponivel": 2 },
+    { "id": 22, "titulo": "As Duas Torres", "autorId": 2, "categoriaId": 2, "isbn": "978-8576570022", "anoPublicacao": 1954, "sinopse": "A Sociedade se divide enquanto a guerra se aproxima.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 0 },
+    { "id": 23, "titulo": "O Retorno do Rei", "autorId": 2, "categoriaId": 2, "isbn": "978-8576570023", "anoPublicacao": 1955, "sinopse": "O desfecho da jornada para destruir o Um Anel.", "capaUrl": "", "quantidadeTotal": 3, "quantidadeDisponivel": 1 },
+    { "id": 24, "titulo": "Quincas Borba", "autorId": 3, "categoriaId": 3, "isbn": "978-8576570024", "anoPublicacao": 1891, "sinopse": "Rubião herda a fortuna de um filósofo excêntrico.", "capaUrl": "", "quantidadeTotal": 2, "quantidadeDisponivel": 2 }
+  ],
+  "membros": [
+    { "id": 1, "nome": "Admin da Silva", "email": "admin@biblioteca.com", "senha": "admin123", "telefone": "11999990000", "avatarUrl": "", "tipo": "admin", "dataCadastro": "2025-01-10T10:00:00.000Z" },
+    { "id": 2, "nome": "Bianca Souza", "email": "bianca@teste.com", "senha": "123456", "telefone": "11988887777", "avatarUrl": "", "tipo": "comum", "dataCadastro": "2025-02-15T14:30:00.000Z" },
+    { "id": 3, "nome": "Carlos Pereira", "email": "carlos@teste.com", "senha": "123456", "telefone": "11977776666", "avatarUrl": "", "tipo": "comum", "dataCadastro": "2025-03-02T09:15:00.000Z" },
+    { "id": 4, "nome": "Duda Martins", "email": "duda@teste.com", "senha": "123456", "telefone": "11966665555", "avatarUrl": "", "tipo": "comum", "dataCadastro": "2025-04-20T18:45:00.000Z" },
+    { "id": 5, "nome": "Eduardo Nathan", "email": "eduardo@teste.com", "senha": "123456", "telefone": "11955554444", "avatarUrl": "", "tipo": "comum", "dataCadastro": "2025-05-05T11:00:00.000Z" }
+  ],
+  "emprestimos": [
+    { "id": 1, "membroId": 2, "livroId": 1, "dataEmprestimo": "2026-06-20T12:00:00.000Z", "dataPrevistaDevolucao": "2026-07-04T12:00:00.000Z", "dataDevolucao": null, "status": "atrasado" },
+    { "id": 2, "membroId": 2, "livroId": 3, "dataEmprestimo": "2026-07-05T12:00:00.000Z", "dataPrevistaDevolucao": "2026-07-19T12:00:00.000Z", "dataDevolucao": null, "status": "ativo" },
+    { "id": 3, "membroId": 3, "livroId": 13, "dataEmprestimo": "2026-06-01T12:00:00.000Z", "dataPrevistaDevolucao": "2026-06-15T12:00:00.000Z", "dataDevolucao": "2026-06-14T09:30:00.000Z", "status": "devolvido" },
+    { "id": 4, "membroId": 3, "livroId": 19, "dataEmprestimo": "2026-07-08T12:00:00.000Z", "dataPrevistaDevolucao": "2026-07-22T12:00:00.000Z", "dataDevolucao": null, "status": "ativo" },
+    { "id": 5, "membroId": 4, "livroId": 4, "dataEmprestimo": "2026-06-10T12:00:00.000Z", "dataPrevistaDevolucao": "2026-06-24T12:00:00.000Z", "dataDevolucao": null, "status": "atrasado" },
+    { "id": 6, "membroId": 5, "livroId": 23, "dataEmprestimo": "2026-07-01T12:00:00.000Z", "dataPrevistaDevolucao": "2026-07-15T12:00:00.000Z", "dataDevolucao": null, "status": "ativo" }
+  ],
+  "reservas": [],
+  "multas": [
+    { "id": 1, "membroId": 2, "emprestimoId": 1, "valor": 12.5, "status": "pendente", "dataPagamento": null },
+    { "id": 2, "membroId": 4, "emprestimoId": 5, "valor": 8.0, "status": "pendente", "dataPagamento": null },
+    { "id": 3, "membroId": 3, "emprestimoId": 3, "valor": 5.0, "status": "paga", "dataPagamento": "2026-06-16T10:00:00.000Z" }
+  ],
+  "avaliacoes": [
+    { "id": 1, "livroId": 3, "membroId": 3, "nota": 5, "comentario": "Um clássico que todo mundo deveria ler.", "criadoEm": "2026-05-01T10:00:00.000Z" },
+    { "id": 2, "livroId": 13, "membroId": 3, "nota": 5, "comentario": "Impressionante como ainda é atual.", "criadoEm": "2026-06-15T10:00:00.000Z" },
+    { "id": 3, "livroId": 1, "membroId": 4, "nota": 4, "comentario": "Ótimo início de saga, um pouco lento no meio.", "criadoEm": "2026-06-01T10:00:00.000Z" }
+  ],
+  "favoritos": []
+}
