@@ -54,22 +54,37 @@ export function LoginForm() {
 
       dispatch(loginSuccess({ membro, token: `mock-token-${membro.id}` }));
       navigate('/');
-      setLoading(false);
     } catch {
       setErro('Não foi possível entrar. Tente novamente.');
+    } finally {
+      setLoading(false);
     }
   }
 
   return (
-    <Box component="form" onSubmit={handleSubmit(onSubmit)} sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+    <Box
+      component="form"
+      onSubmit={handleSubmit(onSubmit)}
+      sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}
+    >
       <Typography variant="h5" fontWeight={600}>
         Entrar
       </Typography>
 
       {erro && <Alert severity="error">{erro}</Alert>}
 
-      <FormTextField name="email" control={control} label="E-mail" type="email" />
-      <FormTextField name="senha" control={control} label="Senha" type="password" />
+      <FormTextField
+        name="email"
+        control={control}
+        label="E-mail"
+        type="email"
+      />
+      <FormTextField
+        name="senha"
+        control={control}
+        label="Senha"
+        type="password"
+      />
 
       <Button type="submit" variant="contained" size="large" disabled={loading}>
         {loading ? 'Entrando...' : 'Entrar'}

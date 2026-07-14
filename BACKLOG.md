@@ -13,6 +13,8 @@ Legenda de dificuldade:
 ## Bugs
 
 ### BUG-001 🟢
+**Status:** ⚠️ Não reproduzido — testado ao vivo com Playwright (carregar página, limpar "Nome", preencher de novo, tudo sem submeter): o botão habilita/desabilita corretamente em tempo real, sem precisar de `mode: 'onChange'` explícito nem de submissão prévia. Pode já não se aplicar nesta versão do react-hook-form (7.81) — revisar/remover este item do backlog.
+
 **Título:** Botão "Salvar" no perfil do membro fica desabilitado mesmo com formulário válido
 
 Ao editar os dados do membro em `/perfil`, em algumas situações o botão "Salvar" permanece desabilitado mesmo após preencher todos os campos corretamente.
@@ -24,6 +26,8 @@ Ao editar os dados do membro em `/perfil`, em algumas situações o botão "Salv
 ---
 
 ### BUG-002 🟢
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Botão de login trava em loading quando a requisição falha
 
 Se a requisição de login falhar (ex: credenciais inválidas, erro de rede), o botão "Entrar" continua no estado de carregamento indefinidamente, obrigando o usuário a recarregar a página.
@@ -35,6 +39,8 @@ Se a requisição de login falhar (ex: credenciais inválidas, erro de rede), o 
 ---
 
 ### BUG-003 🟢
+**Status:** ✅ Confirmado no componente `RatingStars` — obs: ainda não está plugado em nenhuma tela, então precisa ser praticado isoladamente (ex: Storybook/teste), não é reproduzível navegando no app hoje
+
 **Título:** Estrelas de avaliação não refletem o valor ao editar uma avaliação existente
 
 No componente de avaliação por estrelas (`RatingStars`), ao abrir o formulário para editar uma avaliação já existente, as estrelas sempre iniciam vazias, mesmo que o membro já tenha dado uma nota anteriormente.
@@ -46,6 +52,8 @@ No componente de avaliação por estrelas (`RatingStars`), ao abrir o formulári
 ---
 
 ### BUG-004 🟡
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Busca por texto é resetada ao aplicar filtro de categoria no catálogo
 
 Na tela de Catálogo, ao selecionar uma categoria no filtro, o texto digitado no campo de busca é apagado sozinho e a lista volta a mostrar todos os livros da categoria (ignorando o termo buscado).
@@ -57,6 +65,8 @@ Na tela de Catálogo, ao selecionar uma categoria no filtro, o texto digitado no
 ---
 
 ### BUG-005 🟢
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Contador de reservas no header não atualiza ao remover um livro
 
 Ao remover um livro da lista de reservas (`/reservas`), o número exibido no ícone do header não é atualizado — continua mostrando a contagem antiga até a página ser recarregada manualmente.
@@ -67,6 +77,8 @@ Ao remover um livro da lista de reservas (`/reservas`), o número exibido no íc
 ---
 
 ### BUG-006 🟡
+**Status:** ✅ Confirmado no código atual (mecanismo real é uma race condition entre dois `useEffect`, não só divisão por zero)
+
 **Título:** Tela de detalhe do livro quebra quando o livro não tem avaliações
 
 Ao acessar o detalhe de um livro que ainda não recebeu nenhuma avaliação, a página quebra (tela em branco / erro no console) ao tentar calcular a nota média.
@@ -78,6 +90,8 @@ Ao acessar o detalhe de um livro que ainda não recebeu nenhuma avaliação, a p
 ---
 
 ### BUG-007 🟡
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Catálogo de livros perde o filtro ao trocar de página
 
 Ao aplicar um filtro (categoria, autor ou busca) na listagem de livros e depois navegar para a página 2, os filtros aplicados são perdidos e a lista volta a mostrar todos os livros.
@@ -89,6 +103,8 @@ Ao aplicar um filtro (categoria, autor ou busca) na listagem de livros e depois 
 ---
 
 ### BUG-008 🟢
+**Status:** ✅ Confirmado no código atual (fuso do navegador precisa estar bem deslocado do fuso de referência pra reproduzir visualmente)
+
 **Título:** Data prevista de devolução exibida incorretamente
 
 Em alguns fusos horários, a data prevista de devolução exibida em "Meus Empréstimos" aparece um dia antes ou depois da data real armazenada.
@@ -99,6 +115,8 @@ Em alguns fusos horários, a data prevista de devolução exibida em "Meus Empr�
 ---
 
 ### BUG-009 🟡
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Cadastro permite senha e confirmação de senha diferentes
 
 O formulário de cadastro de novo membro (`/cadastro`) permite finalizar o cadastro mesmo quando o campo "Confirmar senha" é diferente do campo "Senha".
@@ -110,6 +128,8 @@ O formulário de cadastro de novo membro (`/cadastro`) permite finalizar o cadas
 ---
 
 ### BUG-010 🟡
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Multa aparece como "paga" mesmo quando o pagamento falha
 
 Ao tentar pagar uma multa em `/multas` e a requisição falhar (ex: erro de rede), a interface ainda mostra a multa como "paga", pois o estado local é atualizado antes de confirmar a resposta da API.
@@ -121,6 +141,8 @@ Ao tentar pagar uma multa em `/multas` e a requisição falhar (ex: erro de rede
 ---
 
 ### BUG-011 🟢
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Menu do usuário no header não fecha ao clicar fora
 
 O menu dropdown do usuário (avatar no header) só fecha se o usuário clicar em uma das opções do menu. Clicar em qualquer outra parte da tela não fecha o menu.
@@ -132,6 +154,8 @@ O menu dropdown do usuário (avatar no header) só fecha se o usuário clicar em
 ---
 
 ### BUG-012 🔴
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Confirmação de empréstimo não trata resposta parcial da API
 
 Ao confirmar um empréstimo com múltiplos livros na lista de reservas, se um dos livros ficar indisponível entre o momento da reserva e a confirmação (ex: outro membro pegou o último exemplar), a tela de sucesso é exibida para todos os livros mesmo que apenas parte deles tenha sido efetivamente emprestada — gerando inconsistência entre o que o membro acha que pegou emprestado e o que realmente está registrado.
@@ -143,6 +167,8 @@ Ao confirmar um empréstimo com múltiplos livros na lista de reservas, se um do
 ---
 
 ### BUG-013 🟡
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Filtro de nacionalidade na tela de Autores não é resetado ao navegar
 
 Ao aplicar um filtro de nacionalidade em `/autores`, navegar para outra tela e depois voltar para `/autores`, o filtro permanece aplicado internamente (o estado do Context não é limpo), mas a URL e o campo visual mostram o filtro "limpo" — dando a impressão de que a busca não está mais ativa quando na verdade ainda está.
@@ -153,6 +179,8 @@ Ao aplicar um filtro de nacionalidade em `/autores`, navegar para outra tela e d
 ---
 
 ### BUG-014 🟡
+**Status:** ✅ Confirmado no código atual (race condition — delete não é aguardado antes do refetch)
+
 **Título:** Tabela de livros no admin nem sempre atualiza após excluir um registro
 
 Na tela `/admin/livros`, ao excluir um livro, a tabela às vezes continua mostrando o item excluído até a página ser recarregada manualmente. O comportamento é inconsistente (às vezes funciona, às vezes não).
@@ -164,6 +192,8 @@ Na tela `/admin/livros`, ao excluir um livro, a tabela às vezes continua mostra
 ---
 
 ### BUG-015 🟢
+**Status:** ✅ Confirmado no código atual
+
 **Título:** Badge de status "atrasado" aparece com a cor errada
 
 Na listagem de "Meus Empréstimos", o badge de status exibe a cor de "ativo" (verde) para empréstimos com status "atrasado", em vez da cor de alerta (vermelho).
