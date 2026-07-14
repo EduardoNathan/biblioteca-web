@@ -25,9 +25,6 @@ const schema = Yup.object({
   senha: Yup.string().required('Informe a senha')
 });
 
-// REF-005 (ainda não implementado): o fluxo de autenticação deveria estar em
-// use-cases/auth + no slice do Redux, seguindo o mesmo padrão dos outros
-// domínios. Aqui a chamada HTTP acontece direto dentro do componente.
 export function LoginForm() {
   const [loading, setLoading] = useState(false);
   const [erro, setErro] = useState<string | null>(null);
@@ -59,9 +56,6 @@ export function LoginForm() {
       navigate('/');
       setLoading(false);
     } catch {
-      // BUG-002: falta um `finally` aqui — setLoading(false) só acontece no
-      // caminho de sucesso acima, então qualquer erro (credenciais inválidas
-      // ou falha de rede) deixa o botão preso no estado de carregamento.
       setErro('Não foi possível entrar. Tente novamente.');
     }
   }

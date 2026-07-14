@@ -42,10 +42,6 @@ export function Multas() {
       .finally(() => setIsLoading(false));
   }, [membro]);
 
-  // BUG-010: o estado local é marcado como "paga" antes da chamada à API
-  // terminar (atualização otimista) e não existe nenhum rollback no catch
-  // — se a requisição falhar, a multa continua aparecendo como paga na
-  // tela mesmo sem ter sido paga de verdade.
   function marcarComoPaga(prev: Multa[], id: number): Multa[] {
     return prev.map((multa) =>
       multa.id === id ? { ...multa, status: 'paga', dataPagamento: new Date().toISOString() } : multa

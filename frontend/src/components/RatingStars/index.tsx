@@ -9,10 +9,6 @@ type RatingStarsProps = {
   readOnly?: boolean;
 };
 
-// BUG-003: o estado interno só é inicializado uma vez a partir de `value`
-// (via useState) e nunca é resincronizado quando a prop muda depois da
-// montagem — por isso, ao abrir o formulário de edição com uma nota já
-// existente, as estrelas continuam aparecendo vazias.
 export function RatingStars({ value, onChange, readOnly }: RatingStarsProps) {
   const [nota, setNota] = useState(value ?? 0);
 

@@ -20,9 +20,6 @@ type CadastroFormValues = {
   confirmarSenha: string;
 };
 
-// BUG-009: `senha` e `confirmarSenha` são validados como campos
-// independentes — falta o `.oneOf([Yup.ref('senha')])` em confirmarSenha,
-// então o formulário aceita senhas diferentes normalmente.
 const schema = Yup.object({
   nome: Yup.string().required('Informe seu nome'),
   email: Yup.string().email('E-mail inválido').required('Informe o e-mail'),

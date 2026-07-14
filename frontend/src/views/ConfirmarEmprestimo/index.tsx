@@ -29,10 +29,6 @@ import { Livro } from 'types';
 
 const PRAZO_EMPRESTIMO_EM_DIAS = 14;
 
-// REF-002 (ainda não implementado): toda a lógica de validação, cálculo de
-// prazos, chamadas de API, tratamento de erro e navegação vive dentro deste
-// componente. A extração para um hook `useConfirmarEmprestimo` é trabalho
-// futuro do backlog.
 export function ConfirmarEmprestimo() {
   const navigate = useNavigate();
   const membro = useAppSelector((state) => state.authentication.membro);
@@ -84,10 +80,6 @@ export function ConfirmarEmprestimo() {
     const dataPrevistaDevolucao = addDays(dataEmprestimo, PRAZO_EMPRESTIMO_EM_DIAS);
 
     try {
-      // BUG-012: Promise.all rejeita (ou "sucede") em bloco — nenhum dos
-      // resultados individuais é inspecionado depois, então não há como
-      // saber aqui quais livros realmente viraram empréstimo e quais
-      // ficaram indisponíveis nesse meio tempo.
       await Promise.all(
         livrosReservados.map((livro) =>
           criarEmprestimoParaLivro(livro, dataEmprestimo, dataPrevistaDevolucao)

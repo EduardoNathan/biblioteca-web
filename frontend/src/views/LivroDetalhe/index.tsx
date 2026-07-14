@@ -60,13 +60,6 @@ export function LivroDetalhe({ livroId }: LivroDetalheProps) {
       .finally(() => setIsLoading(false));
   }, [livroId]);
 
-  // BUG-006: a busca de avaliações roda numa efeito independente do
-  // carregamento principal do livro (`isLoading` acima só cobre livro +
-  // autor + categoria). Isso significa que a tela pode ser liberada para
-  // renderizar o cálculo de média antes de `avaliacoes` ter sido
-  // preenchido, e mesmo quando a requisição termina, um livro sem nenhuma
-  // avaliação chega como array vazio — sem tratamento especial, o cálculo
-  // abaixo gera `NaN` (ou quebra, se `avaliacoes` ainda for `undefined`).
   useEffect(() => {
     if (!livro) {
       return;
@@ -104,9 +97,6 @@ export function LivroDetalhe({ livroId }: LivroDetalheProps) {
     );
   }
 
-  // Cálculo da nota média — quebra quando `avaliacoes` ainda é undefined
-  // (efeito de avaliações não terminou) e vira NaN quando o array é [].
-  // O cast abaixo silencia o TypeScript, mas não protege o app em runtime.
   const listaAvaliacoes = avaliacoes as Avaliacao[];
   const mediaAvaliacoes =
     listaAvaliacoes.reduce((acumulado, avaliacao) => acumulado + avaliacao.nota, 0) /

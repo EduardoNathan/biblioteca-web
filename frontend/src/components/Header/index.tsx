@@ -27,9 +27,6 @@ export function Header() {
   const isAuthenticated = useAppSelector((state) => state.authentication.isAuthenticated);
   const { livrosReservados } = useReservations();
 
-  // BUG-005: o total de reservas é memoizado com um array de dependências
-  // vazio, então esse valor fica "congelado" no primeiro render e não
-  // acompanha as mudanças em `livrosReservados` (adicionar/remover livro).
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const totalReservas = useMemo(() => livrosReservados.length, []);
 

@@ -11,9 +11,6 @@ import { useNavigate } from 'routing';
 import { useAppDispatch, useAppSelector } from 'store';
 import { logout } from 'store/authentication/authenticationSlice';
 
-// BUG-011: o dropdown é montado com um <Box> condicional customizado em vez
-// do componente <Menu> do MUI, então não existe o comportamento nativo de
-// fechar ao clicar fora / pressionar Esc — só fecha ao escolher uma opção.
 export function UserMenu() {
   const [open, setOpen] = useState(false);
   const navigate = useNavigate();

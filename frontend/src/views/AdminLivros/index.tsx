@@ -108,13 +108,6 @@ export function AdminLivros() {
     }
   }
 
-  // IMP-007 ainda não implementada: a exclusão acontece direto ao clicar no
-  // ícone, sem nenhum ConfirmDialog antes.
-  //
-  // BUG-014: a chamada de exclusão não é aguardada antes de disparar o
-  // refetch da lista — às vezes o GET seguinte chega ao servidor antes do
-  // DELETE terminar de fato, então o item excluído ainda aparece na tabela
-  // até a página ser recarregada manualmente.
   function handleExcluir(id: number) {
     new DeletarLivroUseCase().handle(id);
     carregarLivros(paginaAtual);
@@ -178,8 +171,6 @@ export function AdminLivros() {
             <>
               <DataTable columns={colunas} rows={livros} getRowKey={(livro) => livro.id} />
 
-              {/* IMP-006 ainda não implementada: essa paginação é uma
-                  implementação própria, diferente da usada no Catálogo. */}
               <Box sx={{ display: 'flex', justifyContent: 'center', gap: 1, mt: 3 }}>
                 {numerosDePagina.map((numero) => (
                   <Button

@@ -93,9 +93,6 @@ export function EmprestimoDetalhe({ emprestimoId }: EmprestimoDetalheProps) {
     );
   }
 
-  // BUG-008: `toLocaleDateString` converte a data ISO (UTC) para o fuso
-  // horário local do navegador antes de formatar — em fusos negativos isso
-  // pode exibir um dia a menos do que a data prevista realmente armazenada.
   const dataPrevista = new Date(emprestimo.dataPrevistaDevolucao).toLocaleDateString('pt-BR');
   const dataEmprestimo = new Date(emprestimo.dataEmprestimo).toLocaleDateString('pt-BR');
 

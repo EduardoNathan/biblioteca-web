@@ -22,8 +22,6 @@ import { useAutoresFiltro } from 'providers/autores-filtro-context/use-autores-f
 import { Autor } from 'types';
 
 export function Autores() {
-  // BUG-013: `nacionalidade` vem de um Context montado no topo do app (ver
-  // AutoresFiltroProvider) que nunca é resetado ao entrar/sair desta tela.
   const { nacionalidade, setNacionalidade } = useAutoresFiltro();
 
   const [autores, setAutores] = useState<Autor[]>([]);

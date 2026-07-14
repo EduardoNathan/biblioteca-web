@@ -28,10 +28,6 @@ type PerfilFormProps = {
   membro: Membro;
 };
 
-// BUG-001: o `useForm` abaixo não usa `mode: 'onChange'` (nem 'onTouched'),
-// então `formState.isValid` só é recalculado depois de uma tentativa de
-// submissão — antes disso ele começa em `false` e o botão "Salvar"
-// (disabled={!isValid}) não habilita organicamente ao digitar.
 export function PerfilForm({ membro }: PerfilFormProps) {
   const [salvando, setSalvando] = useState(false);
   const dispatch = useAppDispatch();

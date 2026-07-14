@@ -27,9 +27,6 @@ import { Autor, Categoria, Livro } from 'types';
 
 const LIMITE_POR_PAGINA = 8;
 
-// NOTE: a lógica de paginação e filtros do Catálogo fica toda aqui dentro
-// do componente de propósito (ver REF-008 no backlog — extração futura
-// para um hook `useBookCatalog`).
 type FiltrosCatalogo = {
   busca?: string;
   categoriaId?: number;
@@ -95,10 +92,6 @@ export function Catalogo() {
     const valor = event.target.value;
     const categoriaId = valor === '' ? undefined : Number(valor);
 
-    // BUG-004: aqui deveríamos fazer merge com o filtro anterior
-    // (`setFiltros(prev => ({ ...prev, categoriaId }))`), mas o objeto de
-    // filtros é reconstruído do zero — a busca por texto e o autor
-    // selecionado se perdem sempre que a categoria muda.
     setFiltros({ categoriaId });
   }
 
@@ -108,9 +101,6 @@ export function Catalogo() {
     setFiltros((prev) => ({ ...prev, autorId }));
   }
 
-  // BUG-007: a troca de página não reenvia os filtros atuais (categoria,
-  // autor, busca) para a API — nem sincroniza a página/filtros com a URL —
-  // então ao ir para a página 2 a lista volta a mostrar todos os livros.
   function handlePageChange(novaPagina: number) {
     setPage(novaPagina);
     setIsLoading(true);

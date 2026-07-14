@@ -92,8 +92,6 @@ export function MeusEmprestimos() {
         {isLoading && <LoadingSpinner />}
 
         {!isLoading && emprestimos.length === 0 && (
-          // IMP-004 ainda não implementado: aqui deveria existir um
-          // EmptyState ilustrado — por enquanto é só um texto simples.
           <Typography color="text.secondary">nenhum resultado</Typography>
         )}
 
